@@ -186,7 +186,9 @@
       "regional": "Autonómico",
       "contract": "Contrato de transferencia",
       "internal": "Interno UJA"
-    }
+    },
+    "fundedBy": "Financiado por",
+    "institutions": "Entidades participantes"
   },
   "publications": {
     "kicker": "04 — Producción científica",

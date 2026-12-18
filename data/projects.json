@@ -1,5 +1,5 @@
 {
-  "_comment": "Proyectos de investigacion y contratos de transferencia. Cada entrada se pinta como tarjeta en la seccion 'Proyectos'. Si 'items' queda vacio, la seccion entera se oculta sola. Campos: id (unico, kebab-case); acronym (opcional, se muestra como distintivo); title; funder (organismo financiador); programme (convocatoria o plan); reference (codigo del proyecto); role = 'pi' | 'co-pi' | 'researcher' | 'team'; scope = 'european' | 'national' | 'regional' | 'contract' | 'internal'; startDate y endDate en formato AAAA-MM-DD; budget (numero, en euros, o null si no procede publicarlo); status = 'active' | 'finished' (si se omite, se deduce de endDate); url (web del proyecto o null); description (una o dos frases); partners (lista de entidades participantes, opcional); relatedPublications (lista de ids de data/publications/*.json, opcional).",
+  "_comment": "Proyectos de investigacion y contratos de transferencia. Cada entrada se pinta como tarjeta en la seccion 'Proyectos'. Si 'items' queda vacio, la seccion entera se oculta sola. Campos: id (unico, kebab-case); acronym (opcional, se muestra como distintivo); title; funder (organismo financiador); programme (convocatoria o plan); reference (codigo del proyecto); role = 'pi' | 'co-pi' | 'researcher' | 'team'; scope = 'european' | 'national' | 'regional' | 'contract' | 'internal'; startDate y endDate en formato AAAA-MM-DD; budget (numero, en euros, o null si no procede publicarlo); status = 'active' | 'finished' (si se omite, se deduce de endDate); url (web del proyecto o null); description (una o dos frases); partners (lista de entidades participantes, opcional); relatedPublications (lista de ids de data/publications/*.json, opcional). funderLogos e institutions: listas de {name, logo, wide?}; logo es la ruta a la imagen o null (se muestra el nombre como texto). wide=true para tiras de logos combinados (MICIU+AEI).",
   "updated_at": "2026-11-17",
   "items": [
     {
@@ -15,7 +15,20 @@
       "endDate": "2028-08-31",
       "budget": 180250,
       "url": null,
-      "description": "IP: Macarena Espinilla Estévez y Juan Carlos Cuevas Martínez."
+      "description": "IP: Macarena Espinilla Estévez y Juan Carlos Cuevas Martínez.",
+      "funderLogos": [
+        {
+          "name": "Ministerio de Ciencia, Innovación y Universidades · FEDER, UE · Agencia Estatal de Investigación",
+          "logo": "assets/img/logos/funders/miciu-feder-aei.png",
+          "wide": true
+        }
+      ],
+      "institutions": [
+        {
+          "name": "Universidad de Jaén",
+          "logo": "assets/img/logos/institutions/uja.png"
+        }
+      ]
     },
     {
       "id": "hogar-asistido-ia-2024",
@@ -30,7 +43,27 @@
       "endDate": "2026-08-31",
       "budget": 30000,
       "url": null,
-      "description": "IP: Macarena Espinilla Estévez."
+      "description": "IP: Macarena Espinilla Estévez.",
+      "funderLogos": [
+        {
+          "name": "Junta de Andalucía",
+          "logo": "assets/img/logos/funders/junta-andalucia.svg"
+        },
+        {
+          "name": "Unión Europea · FEDER Andalucía 2021-2027",
+          "logo": "assets/img/logos/funders/eu.svg"
+        },
+        {
+          "name": "Universidad de Jaén",
+          "logo": "assets/img/logos/institutions/uja.png"
+        }
+      ],
+      "institutions": [
+        {
+          "name": "Universidad de Jaén",
+          "logo": "assets/img/logos/institutions/uja.png"
+        }
+      ]
     },
     {
       "id": "microchip4age-2024",
@@ -45,7 +78,20 @@
       "endDate": "2025-12-31",
       "budget": 278300,
       "url": null,
-      "description": "IP: Macarena Espinilla Estévez."
+      "description": "IP: Macarena Espinilla Estévez.",
+      "funderLogos": [
+        {
+          "name": "Ministerio de Ciencia, Innovación y Universidades · NextGenerationEU / PRTR · Agencia Estatal de Investigación",
+          "logo": "assets/img/logos/funders/miciu-ngeu-aei.png",
+          "wide": true
+        }
+      ],
+      "institutions": [
+        {
+          "name": "Universidad de Jaén",
+          "logo": "assets/img/logos/institutions/uja.png"
+        }
+      ]
     },
     {
       "id": "platera-2022",
@@ -60,7 +106,24 @@
       "endDate": "2026-08-31",
       "budget": 85547,
       "url": null,
-      "description": "IP: Macarena Espinilla Estévez y Francisco Flórez Revuelta."
+      "description": "IP: Macarena Espinilla Estévez y Francisco Flórez Revuelta.",
+      "funderLogos": [
+        {
+          "name": "Ministerio de Ciencia, Innovación y Universidades · FEDER, UE · Agencia Estatal de Investigación",
+          "logo": "assets/img/logos/funders/miciu-feder-aei.png",
+          "wide": true
+        }
+      ],
+      "institutions": [
+        {
+          "name": "Universidad de Jaén",
+          "logo": "assets/img/logos/institutions/uja.png"
+        },
+        {
+          "name": "Universidad de Alicante",
+          "logo": "assets/img/logos/institutions/ua.svg"
+        }
+      ]
     },
     {
       "id": "pharaon-2019",
@@ -75,7 +138,43 @@
       "endDate": "2024-11-30",
       "budget": 280375,
       "url": null,
-      "description": "IP en la Universidad de Jaén: Macarena Espinilla Estévez y Javier Medina Quero."
+      "description": "IP en la Universidad de Jaén: Macarena Espinilla Estévez y Javier Medina Quero.",
+      "funderLogos": [
+        {
+          "name": "Unión Europea · Horizonte 2020",
+          "logo": "assets/img/logos/funders/eu.svg"
+        }
+      ],
+      "institutions": [
+        {
+          "name": "Universidad de Jaén",
+          "logo": "assets/img/logos/institutions/uja.png"
+        },
+        {
+          "name": "Universidad Politécnica de Cartagena",
+          "logo": "assets/img/logos/institutions/upct.svg"
+        },
+        {
+          "name": "Universidade da Beira Interior",
+          "logo": "assets/img/logos/institutions/ubi.svg"
+        },
+        {
+          "name": "Universidade de Coimbra",
+          "logo": "assets/img/logos/institutions/coimbra.png"
+        },
+        {
+          "name": "University of Twente",
+          "logo": "assets/img/logos/institutions/utwente.svg"
+        },
+        {
+          "name": "University of Primorska",
+          "logo": "assets/img/logos/institutions/primorska.png"
+        },
+        {
+          "name": "University of Tartu",
+          "logo": "assets/img/logos/institutions/tartu.svg"
+        }
+      ]
     },
     {
       "id": "activa-2019",
@@ -90,7 +189,20 @@
       "endDate": "2022-09-30",
       "budget": 55539,
       "url": null,
-      "description": "IP: Macarena Espinilla Estévez."
+      "description": "IP: Macarena Espinilla Estévez.",
+      "funderLogos": [
+        {
+          "name": "Ministerio de Ciencia, Innovación y Universidades · FEDER, UE · Agencia Estatal de Investigación",
+          "logo": "assets/img/logos/funders/miciu-feder-aei.png",
+          "wide": true
+        }
+      ],
+      "institutions": [
+        {
+          "name": "Universidad de Jaén",
+          "logo": "assets/img/logos/institutions/uja.png"
+        }
+      ]
     },
     {
       "id": "fibico-diabetes-2022",
@@ -105,7 +217,19 @@
       "endDate": "2023-05-31",
       "budget": 9034.71,
       "url": null,
-      "description": "IP: Macarena Espinilla Estévez y Javier Medina Quero."
+      "description": "IP: Macarena Espinilla Estévez y Javier Medina Quero.",
+      "funderLogos": [
+        {
+          "name": "Fundación para la Investigación Biomédica de Córdoba (FIBICO)",
+          "logo": null
+        }
+      ],
+      "institutions": [
+        {
+          "name": "Universidad de Jaén",
+          "logo": "assets/img/logos/institutions/uja.png"
+        }
+      ]
     },
     {
       "id": "deterioro-cognitivo-2020",
@@ -120,7 +244,23 @@
       "endDate": "2021-04-13",
       "budget": 67236,
       "url": null,
-      "description": "IP: Macarena Espinilla Estévez y Javier Medina Quero."
+      "description": "IP: Macarena Espinilla Estévez y Javier Medina Quero.",
+      "funderLogos": [
+        {
+          "name": "Nazaríes Information Technologies",
+          "logo": "assets/img/logos/funders/nazaries.svg"
+        },
+        {
+          "name": "Trevenque Sistemas de Información",
+          "logo": "assets/img/logos/funders/trevenque.svg"
+        }
+      ],
+      "institutions": [
+        {
+          "name": "Universidad de Jaén",
+          "logo": "assets/img/logos/institutions/uja.png"
+        }
+      ]
     }
   ]
 }

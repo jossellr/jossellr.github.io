@@ -484,7 +484,7 @@
 
         nav.querySelectorAll(".topnav-link").forEach(function (link) {
             link.addEventListener("click", function () {
-                if (window.matchMedia("(max-width: 1023px)").matches) {
+                if (window.matchMedia("(max-width: 1099px)").matches) {
                     nav.classList.remove("is-open");
                     toggle.setAttribute("aria-expanded", "false");
                     toggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
@@ -2057,6 +2057,24 @@
             }
         }
 
+        // Logos de financiadores y de entidades participantes. Si una entrada
+        // no tiene logo, se muestra su nombre como texto.
+        function logoRow(list, labelKey, cls) {
+            if (!list || !list.length) return "";
+            var items = list.map(function (e) {
+                var name = escapeHtml(e.name || "");
+                return e.logo
+                    ? '<span class="project-logo' + (e.wide ? " is-wide" : "") + '" title="' + name + '">' +
+                      '<img src="' + escapeHtml(e.logo) + '" alt="' + name + '" loading="lazy" decoding="async" /></span>'
+                    : '<span class="project-logo is-text" title="' + name + '">' + name + "</span>";
+            }).join("");
+            return '<div class="project-logos ' + cls + '">' +
+                '<span class="project-logos-label">' + escapeHtml(t(labelKey)) + "</span>" +
+                '<div class="project-logos-row">' + items + "</div></div>";
+        }
+        var logos = logoRow(p.funderLogos, "projects.fundedBy", "is-funders") +
+            logoRow(p.institutions, "projects.institutions", "is-institutions");
+
         return '<article class="project-card' + (active ? " is-active" : "") + '"' +
             (p.scope ? ' data-scope="' + escapeHtml(p.scope) + '"' : "") + '>' +
             '<div class="project-head">' + acronym + statusChip + "</div>" +
@@ -2066,6 +2084,7 @@
             partners +
             related +
             '<div class="project-chips">' + roleChip + scopeChip + datesChip + budgetChip + "</div>" +
+            logos +
         "</article>";
     }
 

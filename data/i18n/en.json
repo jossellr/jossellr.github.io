@@ -186,7 +186,9 @@
       "regional": "Regional",
       "contract": "Transfer contract",
       "internal": "UJA internal"
-    }
+    },
+    "fundedBy": "Funded by",
+    "institutions": "Participating institutions"
   },
   "publications": {
     "kicker": "04 — Scientific output",

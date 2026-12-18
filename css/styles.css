@@ -1332,8 +1332,8 @@ a.metric-chip.chip-core:hover { filter: brightness(.95); box-shadow: 0 1px 4px r
     .hero-text { text-align: left; }
 }
 
-/* Menú hamburguesa: por debajo de 1024 px los seis enlaces no caben en una fila */
-@media (max-width: 1023px) {
+/* Menú hamburguesa: por debajo de 1100 px los seis enlaces no caben en una fila */
+@media (max-width: 1099px) {
     .topnav {
         position: fixed;
         top: var(--topbar-height);
@@ -1810,6 +1810,58 @@ a.metric-chip.chip-core:hover { filter: brightness(.95); box-shadow: 0 1px 4px r
     gap: .4rem;
     margin-top: auto;
     padding-top: .5rem;
+}
+
+/* Logos de financiadores y entidades participantes */
+.project-logos {
+    display: flex;
+    flex-direction: column;
+    gap: .35rem;
+    padding-top: .7rem;
+    border-top: 1px solid var(--color-border);
+}
+.project-logos + .project-logos { border-top: none; padding-top: .2rem; }
+.project-logos-label {
+    font-family: var(--font-mono, ui-monospace, monospace);
+    font-size: .68rem;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+}
+.project-logos-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .45rem;
+}
+/* Placa blanca: los logos oficiales están pensados para fondo claro,
+   así se leen igual en modo oscuro. */
+.project-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    padding: .3rem .5rem;
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+}
+.project-logo img {
+    display: block;
+    height: 100%;
+    width: auto;
+    max-width: 150px;
+    object-fit: contain;
+}
+.project-logo.is-wide { height: 56px; padding: .25rem .35rem; }
+.project-logo.is-wide img { max-width: 100%; }
+.project-logo.is-text {
+    font-size: .75rem;
+    font-weight: 600;
+    color: #374151;
+    max-width: 100%;
+    line-height: 1.25;
+    text-align: center;
 }
 
 @media (max-width: 600px) {
