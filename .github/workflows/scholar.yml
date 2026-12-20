@@ -42,11 +42,9 @@ jobs:
 
       - name: Raspar perfil de Google Scholar
         run: python scripts/update_scholar.py
-        # Si Google Scholar nos mete CAPTCHA pese a los reintentos con
-        # FreeProxies, dejamos pasar el fallo: data/scholar.json se queda
-        # como estaba y el próximo lunes (o un workflow_dispatch a mano)
-        # lo vuelve a intentar.
-        continue-on-error: true
+        # Sin continue-on-error: si el script falla (CAPTCHA, dependencia rota...)
+        # la ejecución queda en rojo y GitHub avisa por correo. data/scholar.json
+        # se queda como estaba y el próximo lunes se vuelve a intentar.
 
       - name: Commitear cambios si los hay
         run: |
@@ -58,4 +56,22 @@ jobs:
             git push
           else
             echo "Sin cambios."
+          fi
+
+      # GitHub desactiva los workflows programados de un repositorio público
+      # tras 60 días sin commits. Si el último commit tiene más de 45 días
+      # (p. ej. porque Scholar lleva semanas fallando), hacemos un commit vacío
+      # para que el workflow siga activo. Se ejecuta aunque el raspado falle.
+      - name: Mantener el workflow activo
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --ff-only --quiet
+          last=$(git log -1 --format=%ct)
+          age_days=$(( ($(date +%s) - last) / 86400 ))
+          echo "Último commit hace ${age_days} días."
+          if (( age_days >= 45 )); then
+            git commit --allow-empty -m "chore(keepalive): mantener activo el workflow de Google Scholar"
+            git push
           fi
