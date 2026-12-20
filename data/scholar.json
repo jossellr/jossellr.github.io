@@ -1,87 +1,23 @@
 {
-  "updated_at": "2026-12-20T21:41:54+00:00",
+  "updated_at": "2026-12-20T21:54:03+00:00",
   "source": "Google Scholar",
   "scholar_id": "Am2sDmIAAAAJ",
   "name": "José Luis López Ruiz",
   "affiliation": "Assistant Professor at the University of Jaén",
-  "citations": 506,
-  "citations_5y": 476,
+  "citations": 474,
+  "citations_5y": 473,
   "h_index": 11,
   "h_index_5y": 11,
-  "i10_index": 13,
+  "i10_index": 12,
   "i10_index_5y": 12,
   "counts_by_year": [
     {
-      "year": 2005,
-      "cited_by_count": 2
-    },
-    {
-      "year": 2006,
-      "cited_by_count": 3
-    },
-    {
-      "year": 2007,
-      "cited_by_count": 1
-    },
-    {
-      "year": 2008,
-      "cited_by_count": 3
-    },
-    {
-      "year": 2009,
-      "cited_by_count": 1
-    },
-    {
-      "year": 2010,
-      "cited_by_count": 1
-    },
-    {
-      "year": 2011,
-      "cited_by_count": 4
-    },
-    {
-      "year": 2012,
-      "cited_by_count": 2
-    },
-    {
-      "year": 2013,
-      "cited_by_count": 1
-    },
-    {
-      "year": 2014,
-      "cited_by_count": 1
-    },
-    {
-      "year": 2015,
-      "cited_by_count": 2
-    },
-    {
-      "year": 2016,
-      "cited_by_count": 2
-    },
-    {
-      "year": 2017,
-      "cited_by_count": 0
-    },
-    {
-      "year": 2018,
-      "cited_by_count": 0
-    },
-    {
-      "year": 2019,
-      "cited_by_count": 0
-    },
-    {
-      "year": 2020,
-      "cited_by_count": 0
-    },
-    {
       "year": 2021,
-      "cited_by_count": 7
+      "cited_by_count": 6
     },
     {
       "year": 2022,
-      "cited_by_count": 27
+      "cited_by_count": 26
     },
     {
       "year": 2023,
@@ -89,7 +25,7 @@
     },
     {
       "year": 2024,
-      "cited_by_count": 107
+      "cited_by_count": 106
     },
     {
       "year": 2025,
